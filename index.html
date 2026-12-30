@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0e14">
+<title>LART Avisos</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <div><h1>LART <span>Avisos</span></h1><p id="estado"></p></div>
+  <button id="abrirDef" class="icone" aria-label="Definições">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+  </button>
+</header>
+<nav id="filtros" aria-label="Filtrar avisos"></nav>
+<main id="lista" aria-live="polite"></main>
+<dialog id="def" aria-labelledby="defT">
+  <div class="topo"><h2 id="defT">Definições</h2><button id="fechar" class="icone" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="passos"></div>
+  <section><h3>Manutenção</h3>
+    <button id="teste" class="sec">Mostrar notificação de teste</button>
+    <button id="limpar" class="sec perigo">Apagar os avisos deste telemóvel</button>
+  </section>
+</dialog>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
